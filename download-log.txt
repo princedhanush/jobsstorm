@@ -1,0 +1,265 @@
+🔑 Got authentication token
+
+🔍 Fetching deployment info for: dpl_7d87n4pZ4yDMB41z7MFpPcbH5FH2
+✅ Got deployment info
+
+📦 Deployment ID:  dpl_7d87n4pZ4yDMB41z7MFpPcbH5FH2
+🌐 Deployment URL: jobs-storm-a38tysbnd-dhanush3.vercel.app
+📁 Project:        jobs-storm
+
+📋 Fetching file tree from API...
+
+✅ Got file tree
+
+⬇️  Downloading files...
+
+📁 Output directory: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel
+
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\assets\contact-hero.png
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\assets\hero-illustration.png
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\assets\logo.png
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\file.svg
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\globe.svg
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\logo.jpg
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\next.svg
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\vercel.svg
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\window.svg
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\about\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\candidate\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\company\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\contact\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\jobs\[id]\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\jobs\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\pricing\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\privacy\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\layout.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\audit-logs\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\companies\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\dashboard\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\jobs\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\settings\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\subscriptions\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\users\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\layout.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\api\profile\me\documents\route.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\api\subscriptions\activate-and-generate\route.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\applications\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\assessments\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\dashboard\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\documents\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\jobs\[id]\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\jobs\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\profile\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\settings\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\subscription\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\tools\resume-matcher\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\layout.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\analytics\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\candidates\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\dashboard\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\interviews\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\jobs\new\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\jobs\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\messages\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\profile\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\settings\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\subscription\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\suggested-candidates\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\team\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\layout.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\eprofile\view\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\login\admin\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\login\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\register\page.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\favicon.ico
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\globals.css
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\layout.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\page.module.css
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\AdminSidebar.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\CompanySidebar.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\Header.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\Sidebar.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\eprofile\DocumentUploadCard.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\eprofile\EProfileGenerator.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\eprofile\LuxurySubscriptionCard.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\jobs\JobCardList.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\jobs\JobFilters.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\jobs\JobSidebar.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\modals\SubscriptionGateModal.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\CompanyTicker.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\DualCTA.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\FeaturedJobs.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\HeroSection.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\IndustryGrid.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\MobileAppCTA.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\Newsletter.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\PublicFooter.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\PublicHeader.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\ResourcesSection.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\SubscriptionPopup.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\TopCompanies.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Button.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Card.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Input.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Modal.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\context\AuthContext.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\context\JobContext.tsx
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\documentService.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\pdfService.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\subscriptionService.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\uploadService.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\db.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\mockData.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\README.md
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\eslint.config.mjs
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\jobsstorm.db
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\next-env.d.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\next.config.ts
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\package-lock.json
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\package.json
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\postcss.config.js
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\tailwind.config.js
+✅ Downloaded: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\tsconfig.json
+
+🎉 All files processed successfully!
+
+📊 Running comparison...
+
+📁 Total files: 106
+   ✅ Downloaded: 106
+   ⏭️  Skipped: 0
+💾 Total size: 1.50 MB
+
+📈 File types breakdown:
+   tsx               76 files
+   ts                10 files
+   svg                5 files
+   png                3 files
+   json               3 files
+   css                2 files
+   js                 2 files
+   jpg                1 files
+   ico                1 files
+   md                 1 files
+
+🔍 Verifying important files:
+   ✅ package.json                                  0.8 KB
+   ✅ next.config.ts                                0.1 KB
+   ✅ tsconfig.json                                 0.7 KB
+   ❌ src/middleware.ts - NOT FOUND
+   ✅ src/app/layout.tsx                            0.8 KB
+   ❌ src/services/prisma/schema.prisma - NOT FOUND
+
+🌳 File structure tree:
+
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\eslint.config.mjs
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\jobsstorm.db
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\next-env.d.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\next.config.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\package-lock.json
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\package.json
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\postcss.config.js
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\assets\contact-hero.png
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\assets\hero-illustration.png
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\assets\logo.png
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\file.svg
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\globe.svg
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\logo.jpg
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\next.svg
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\vercel.svg
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\public\window.svg
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\README.md
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\about\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\candidate\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\company\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\contact\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\jobs\[id]\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\jobs\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\layout.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\pricing\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\(public)\privacy\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\audit-logs\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\companies\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\dashboard\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\jobs\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\layout.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\settings\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\subscriptions\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\admin\users\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\api\profile\me\documents\route.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\api\subscriptions\activate-and-generate\route.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\applications\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\assessments\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\dashboard\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\documents\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\jobs\[id]\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\jobs\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\layout.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\profile\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\settings\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\subscription\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\candidate\tools\resume-matcher\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\analytics\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\candidates\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\dashboard\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\interviews\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\jobs\new\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\jobs\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\layout.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\messages\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\profile\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\settings\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\subscription\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\suggested-candidates\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\company\team\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\eprofile\view\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\favicon.ico
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\globals.css
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\layout.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\login\admin\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\login\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\page.module.css
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\app\register\page.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\AdminSidebar.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\CompanySidebar.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\Header.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\dashboard\Sidebar.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\eprofile\DocumentUploadCard.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\eprofile\EProfileGenerator.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\eprofile\LuxurySubscriptionCard.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\jobs\JobCardList.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\jobs\JobFilters.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\jobs\JobSidebar.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\modals\SubscriptionGateModal.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\CompanyTicker.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\DualCTA.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\FeaturedJobs.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\HeroSection.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\IndustryGrid.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\MobileAppCTA.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\Newsletter.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\PublicFooter.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\PublicHeader.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\ResourcesSection.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\SubscriptionPopup.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\public\TopCompanies.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Button.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Card.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Input.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\components\ui\Modal.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\context\AuthContext.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\context\JobContext.tsx
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\db.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\mockData.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\documentService.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\pdfService.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\subscriptionService.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\src\lib\services\uploadService.ts
+├── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\tailwind.config.js
+└── 📄 C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\tsconfig.json
+
+✨ Download and verification complete!
+📄 Full log saved to: C:\Users\Admin\.gemini\antigravity\scratch\jobsstorm_vercel\download-log.txt
+
